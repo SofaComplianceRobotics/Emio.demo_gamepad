@@ -67,9 +67,9 @@ def createScene(rootnode):
     import Sofa.SoftRobotsInverse
     import Sofa.SoftRobots
     MyGui.setInverseProblemSolver(solver=rootnode.ConstraintSolver)
-    MyGui.addTCP(label="TCP", 
-                 constraint=emio.effector.EffectorCoord, 
-                 min=target.min.value, max=target.max.value)
+    MyGui.addTCPTarget(label="TCP Target", 
+                       constraint=emio.effector.EffectorCoord, 
+                       min=target.min.value, max=target.max.value)
     MyGui.addAccessoryFeature(accessoryLabel="Gripper", 
                               featureLabel="Opening (mm)", 
                               data=emio.centerpart.effector.Distance.DistanceMapping.restLengths, 
